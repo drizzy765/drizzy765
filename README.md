@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=28&duration=3000&pause=1000&color=FF3B4E&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Agoro+Oluwatimilehin+(Timi);ML%2FAI+Engineer+%7C+%7C+Speech+%26+LLM+Systems;Forecasting+%C2%B7+Retrieval+%C2%B7+Responsible+AI;Based+in+Lagos+%F0%9F%87%B3%F0%9F%87%AC" alt="Typing SVG" />
 
-### ML/AI Engineer · Quant Data Scientist · Speech & LLM Systems · MLOps
+### ML/AI Engineer  · Speech & LLM Systems · MLOps
 
 I build ML systems for emerging markets: code-switched speech AI, LLM retrieval and recommendation, and regime-aware financial forecasting, shipped with tests, tracking and real deployments.
 
